@@ -1,8 +1,20 @@
 {
- "generated_at": "2026-11-28T20:50:21.793Z",
+ "generated_at": "2026-11-30T23:19:38.869Z",
  "source": "durazno.uy",
  "api": "https://durazno.uy/api/noticias?pagina=1&por_pagina=30",
  "items": [
+  {
+   "id": 5977,
+   "titulo": "Noticicación - Nº: INF-014616/2026",
+   "alias": "noticicacion-no-inf-014616-2026",
+   "resumen": "INFORMEN°: INF-014616/2026 Durazno, 27 de noviembre de 2026 De acuerdo a lo establecido en el Decreto de la Junta Departamental Nº 2513/20 se dispone notificar a los propietarios&nbsp; de los vehículo…",
+   "contenido": "<div style=\"text-align: right;\">INFORME<br><br>N°: INF-014616/2026 Durazno, 27 de noviembre de 2026<br></div><br><div>De acuerdo a lo establecido en el Decreto de la Junta Departamental Nº 2513/20 se dispone notificar a los propietarios&nbsp; de los vehículos cuya matrícula se detallan a continuación, de las contravenciones señaladas.</div><div><br></div><div><table class=\"w-full border-collapse\"><thead><tr><th class=\"border p-2\">MATRICULA</th><th class=\"border p-2\">FECHA</th><th class=\"border p-2\">HORA</th><th class=\"border p-2\">LUGAR</th><th class=\"border p-2\">BOLETA</th></tr></thead><tbody><tr><td class=\"border p-2\">NCO 5189</td><td class=\"border p-2\">&nbsp;15/11/2026</td><td class=\"border p-2\">&nbsp;16:00</td><td class=\"border p-2\">19 DE ABRIL 735</td><td class=\"border p-2\">&nbsp;86419</td></tr></tbody></table><p>Se dispone la notificación por este medio por no tener el domicilio de quien debe tener conocimiento de la infracción, contando con un plazo de 30 dias hábiles a partir de la publicación para realizar los descargos correspondientes.</p></div>",
+   "categoria_nombre": "Multas de Transito",
+   "fecha": "27/11/2026",
+   "fecha_publicacion": "2026-11-30T12:00:00+00:00",
+   "imagen": "",
+   "og_imagen": ""
+  },
   {
    "id": 5976,
    "titulo": "Ricardo Vairo destacó las instalaciones del Polideportivo Ernesto de León",
@@ -350,18 +362,6 @@
    "fecha_publicacion": "2026-11-17T14:18:00+00:00",
    "imagen": "https://raw.githubusercontent.com/Unseen26uy/durazno-feed/main/media/45bec641d1e6e40ee18a01fe.jpg",
    "og_imagen": "https://raw.githubusercontent.com/Unseen26uy/durazno-feed/main/media/45bec641d1e6e40ee18a01fe.jpg"
-  },
-  {
-   "id": 5947,
-   "titulo": "El mejor chivito del Uruguay es de Durazno: Carro El Tío ganó en Punta del Este",
-   "alias": "el-mejor-chivito-del-uruguay-es-de-durazno-carro-el-tio-gano-en-punta-del-este",
-   "resumen": "El emprendimiento gastronómico duraznense Carro El Tío, de José María Medero, obtuvo el primer puesto en el Festival del Chivito, celebrado este domingo 15 de noviembre en Punta del Este, imponiéndose por votación popular entre propuestas gastronómicas de diferentes puntos del país.\n",
-   "contenido": "La actividad se desarrolló en el<b> estacionamiento de Punta Shopping</b> y reunió a más de <b>25 propuestas gastronómicas</b>, en una celebración que convocó a <b>miles de personas</b> para conmemorar los <b>80 años del nacimiento del tradicional chivito uruguayo.</b><div><br></div><div>El público tuvo la oportunidad de <b>degustar las distintas preparaciones y elegir sus favoritas</b>, otorgando el <b>primer lugar al emprendimiento de Durazno.</b></div><div><br></div><div><b>Carro El Tío </b>cuenta con <b>28 años de trayectoria bajo ese nombre</b> y es <b>uno de los establecimientos gastronómicos tradicionales de la ciudad. </b>Su responsable, <b>José María Medero</b>, comenzó a trabajar en el rubro a los <b>13 años</b>, acumulando casi <b>cuatro décadas de experiencia.</b></div><div><br></div><div>Durante el festival, el equipo duraznense comercializó <b>aproximadamente 300 chivitos</b>, presentando tanto <b>una versión inspirada en la receta original </b>como su tradicional <b>Chivito El Tío</b>, una<b> preparación propia que incorpora distintos ingredientes y acompañamientos.</b></div><div><br></div><div>La celebración también incluyó <b>espectáculos musicales, actividades culturales y una exposición dedicada a la historia del chivito</b>, creado en Punta del Este en 1946 por <b>Antonio Carbonaro.</b></div><div><br></div><div>El reconocimiento obtenido por Carro El Tío representa<b> un importante logro para este emprendimiento familiar </b>y contribuye a<b> proyectar la gastronomía de Durazno a nivel nacional</b>, destacando el <b>trabajo, la trayectoria y la calidad de sus propuestas.</b></div>",
-   "categoria_nombre": "Noticias departamentales",
-   "fecha": "16 de noviembre, 2026",
-   "fecha_publicacion": "2026-11-16T23:48:22.389989+00:00",
-   "imagen": "https://raw.githubusercontent.com/Unseen26uy/durazno-feed/main/media/9b32a2ed190b61f455324504.jpg",
-   "og_imagen": "https://raw.githubusercontent.com/Unseen26uy/durazno-feed/main/media/9b32a2ed190b61f455324504.jpg"
   }
  ]
 }
