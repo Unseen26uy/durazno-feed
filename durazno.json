@@ -1,8 +1,32 @@
 {
- "generated_at": "2026-12-15T08:46:58.897Z",
+ "generated_at": "2026-12-16T04:13:59.411Z",
  "source": "durazno.uy",
  "api": "https://durazno.uy/api/noticias?pagina=1&por_pagina=30",
  "items": [
+  {
+   "id": 6028,
+   "titulo": "Papá Noel recorrerá los barrios de Durazno y habrá un pesebre viviente",
+   "alias": "papa-noel-recorrera-los-barrios-de-durazno-y-habra-un-pesebre-viviente",
+   "resumen": "En el marco de las actividades navideñas, el Gobierno de Durazno continúa promoviendo propuestas para disfrutar en familia, compartir las tradiciones y generar espacios de encuentro entre los vecinos.",
+   "contenido": "<p>Del 20 al 23 de diciembre, <b>Papá Noel recorrerá los distintos Centros de Integración Barrial (CIB) de la ciudad</b>, donde los más pequeños tendrán la oportunidad de <b>encontrarse con él y compartir la magia de la Navidad.</b></p><h2>Cronograma del recorrido de Papá Noel</h2><p><b>Domingo 20 de diciembre</b></p><p><span style=\"font-size: 0.875rem;\">● 18:00 a 18:40 horas – CIB Las Higueras.</span></p><p><span style=\"font-size: 0.875rem;\">● 19:00 a 19:40 horas – CIB Moroni.</span></p><p><span style=\"font-size: 0.875rem;\"><b>Lunes 21 de diciembre</b></span></p><p>●\t18:00 a 18:40 horas – CIB Varona.</p><p>●\t19:00 a 19:40 horas – CIB La Amarilla.</p><p><b>Martes 22 de diciembre</b></p><p>●\t18:00 a 18:40 horas – CIB Zona Este.</p><p>●\t19:00 a 19:40 horas – CIB BUEM.</p><p>●\t20:00 a 20:40 horas – CIB Santa Bernardina.</p><p><b>Miércoles 23 de diciembre</b></p><p>●\t19:00 a 19:40 horas – CIB Plaza Nº 1.</p><h2><b>Pesebre viviente frente a Plaza Independencia</b></h2><p>El domingo 20 de diciembre también se realizará un <b>pesebre viviente frente a la iglesia San Pedro, sobre calle Batlle y Ordóñez.</b></p><p>La representación contará con<b> música y la narración de la historia del nacimiento de Jesús</b>, en un espacio acondicionado para que las familias puedan <b>disfrutar de la actividad desde la calle y Plaza Independencia.</b></p><p>Con motivo de esta actividad, la circulación vehicular por calle Batlle y Ordóñez, entre Manuel Oribe y Píriz, permanecerá interrumpida entre las 18:00 y las 21:00 horas.</p><p>La invitación es a seguir disfrutando de una Navidad que nos encuentra <b>compartiendo en familia, en nuestros barrios y espacios públicos.</b></p><p><br></p>",
+   "categoria_nombre": "Noticias departamentales",
+   "fecha": "15 de diciembre, 2026",
+   "fecha_publicacion": "2026-12-15T14:41:00+00:00",
+   "imagen": "https://raw.githubusercontent.com/Unseen26uy/durazno-feed/main/media/3dbd087ee6172db6cd5b2116.png",
+   "og_imagen": "https://raw.githubusercontent.com/Unseen26uy/durazno-feed/main/media/3dbd087ee6172db6cd5b2116.png"
+  },
+  {
+   "id": 6027,
+   "titulo": "Cerro Chato se prepara para el Festival Reencuentro de las Familias",
+   "alias": "cerro-chato-se-prepara-para-el-festival-reencuentro-de-las-familias",
+   "resumen": "Este sábado 19 de diciembre, Cerro Chato será escenario de una nueva edición del Festival Reencuentro de las Familias, una propuesta que reúne música, tradición, artesanía, producción y desarrollo local.",
+   "contenido": "<p>La actividad se desarrollará en el<b> Estadio de Fútbol Infantil de Cerro Chato</b>, a partir de las <b>19:00 horas</b>, con el desfile y la<b> elección de la Reina del Verano.</b></p><p>Desde las <b>21:00 horas</b>, el escenario recibirá a<b> destacados artistas locales y nacionales</b>, con una <b>variada propuesta musical para disfrutar en familia.</b></p><h2><b>Grilla artística:</b></h2><table class=\"w-full border-collapse\"><thead><tr><th scope=\"col\" class=\"border p-2\">●</th><th scope=\"col\" class=\"border p-2\"><span style=\"font-weight: normal;\">Enzo y la Sub 21</span></th></tr></thead><tbody><tr><td class=\"border p-2\">●</td><td class=\"border p-2\">Martín Piña</td></tr><tr><td class=\"border p-2\">●</td><td class=\"border p-2\">A Modo Plena</td></tr><tr><td class=\"border p-2\">●</td><td class=\"border p-2\">La Tribu</td></tr><tr><td class=\"border p-2\">●</td><td class=\"border p-2\">La Heroica</td></tr><tr><td class=\"border p-2\">●</td><td class=\"border p-2\">Tomyflex</td></tr><tr><td class=\"border p-2\">●</td><td class=\"border p-2\">La Majo</td></tr><tr><td class=\"border p-2\">●</td><td class=\"border p-2\">Karibe con K</td></tr><tr><td class=\"border p-2\">●</td><td class=\"border p-2\">Dúo Ale y Juan</td></tr><tr><td class=\"border p-2\">●</td><td class=\"border p-2\">Los Polkeros del Yí</td></tr></tbody></table><p><span style=\"font-size: 0.875rem;\">El festival, organizado por la <b>Junta Local de Cerro Chato</b>, contará con <b>entrada libre y gratuita </b>e invita a vecinos y visitantes de toda la región a compartir <b>una jornada de encuentro y celebración.</b></span></p><p><b>Festival Reencuentro de las Familias:&nbsp;</b><span style=\"font-size: 0.875rem;\">Porque los mejores momentos se disfrutan juntos.</span></p><p><br></p>",
+   "categoria_nombre": "Noticias departamentales",
+   "fecha": "15 de diciembre, 2026",
+   "fecha_publicacion": "2026-12-15T12:46:02.137379+00:00",
+   "imagen": "https://raw.githubusercontent.com/Unseen26uy/durazno-feed/main/media/68aeaf6a0913336ac3378b1e.jpg",
+   "og_imagen": "https://raw.githubusercontent.com/Unseen26uy/durazno-feed/main/media/68aeaf6a0913336ac3378b1e.jpg"
+  },
   {
    "id": 6026,
    "titulo": "Newcom Las Higueras se consagró campeón invicto en dos categorías",
@@ -338,30 +362,6 @@
    "fecha_publicacion": "2026-12-08T09:41:00+00:00",
    "imagen": "https://raw.githubusercontent.com/Unseen26uy/durazno-feed/main/media/8fe9beca4af7464eb6b70e7a.jpg",
    "og_imagen": "https://raw.githubusercontent.com/Unseen26uy/durazno-feed/main/media/8fe9beca4af7464eb6b70e7a.jpg"
-  },
-  {
-   "id": 5998,
-   "titulo": "Cardos Rugby cerró el año celebrando su crecimiento junto a las familias",
-   "alias": "cardos-rugby-cerro-el-ano-celebrando-su-crecimiento-junto-a-las-familias",
-   "resumen": "Con una jornada de deporte, recreación e integración familiar, Cardos Rugby realizó el domingo 6 de diciembre el cierre de sus actividades 2026, en su cancha ubicada en el predio de la Sociedad Rural …",
-   "contenido": "Con una jornada de deporte, recreación e integración familiar, Cardos Rugby realizó el domingo 6 de diciembre el cierre de sus actividades 2026, en su cancha ubicada en el predio de la Sociedad Rural de Durazno, en Santa Bernardina.<div><br></div><div>La institución, que representa al departamento en los torneos oficiales de la Unión de Rugby del Uruguay (URU), reunió a jugadores de distintas categorías, familiares y amigos del club. La actividad contó también con la presencia del intendente de Durazno, Dr. Felipe Algorta Brít, quien concurrió junto a su familia.</div><div><br></div><div>Adrián Mon, Matías Pulleiro y Sergio Alonso, integrantes de Cardos Rugby, destacaron el crecimiento de la institución y el valor del deporte como herramienta de integración y formación.</div><div><br></div><div>“Arrancamos siendo treinta y este año estamos terminando cerrando ciento cincuenta”, señalaron, haciendo referencia al sostenido crecimiento del club, que cuenta con categorías infantiles y juveniles.</div><div><br></div><div>Asimismo, invitaron a niños, jóvenes y adultos a sumarse a la institución durante el próximo año, destacando que el rugby es un deporte que une y, sobre todo, forma amigos para toda la vida.</div><div><br></div><div><b>Más infraestructura para el desarrollo deportivo</b></div><div><span style=\"font-size: 0.875rem;\">Durante la jornada, el intendente Felipe Algorta valoró el crecimiento de Cardos Rugby y el compromiso de las familias que acompañan a la institución.&nbsp;</span><span style=\"font-size: 0.875rem;\">En ese sentido, hizo referencia a la nueva cancha de césped sintético que el Gobierno de Durazno construye junto al predio del Bioparque, destinada a la práctica de rugby y fútbol, y adelantó que en el espacio contiguo se proyecta construir una cancha de hockey.&nbsp;</span><span style=\"font-size: 0.875rem;\">“Son deportes que han crecido y van a seguir creciendo, y queremos que se expandan para todo el departamento”, expresó el jefe comunal.</span></div><div><br></div>",
-   "categoria_nombre": "Noticias departamentales",
-   "fecha": "8 de diciembre, 2026",
-   "fecha_publicacion": "2026-12-08T09:29:42.307650+00:00",
-   "imagen": "https://raw.githubusercontent.com/Unseen26uy/durazno-feed/main/media/cb9327769299daa68b1a81c5.jpg",
-   "og_imagen": "https://raw.githubusercontent.com/Unseen26uy/durazno-feed/main/media/cb9327769299daa68b1a81c5.jpg"
-  },
-  {
-   "id": 5997,
-   "titulo": "Noche de los Museos: historia, fotografía y una innovadora experiencia sonora en Durazno",
-   "alias": "noche-de-los-museos-historia-fotografia-y-una-innovadora-experiencia-sonora-en-durazno",
-   "resumen": "En el marco de la Noche de los Museos, que se celebrará el próximo viernes 11 de diciembre, el Gobierno de Durazno invita a disfrutar de una programación especial que propone descubrir el patrimonio, …",
-   "contenido": "En el marco de la Noche de los Museos, que se celebrará el próximo viernes 11 de diciembre, el Gobierno de Durazno invita a disfrutar de una programación especial que propone descubrir el patrimonio, el arte y la historia a través de diferentes experiencias para toda la familia.<div><br></div><div><b>Museo Histórico de Durazno – Casa de Rivera</b></div><div><span style=\"font-size: 0.875rem;\">De 18:00 a 24:00 horas, el público podrá recorrer una nueva muestra del fotógrafo duraznense Vladimiro Delgado, que cuenta con el montaje y la curaduría de Foto Club Durazno.</span></div><div><br></div><div>La exposición permanecerá en sala durante todo el mes de diciembre y tendrá su presentación oficial en fecha a confirmar.&nbsp;<span style=\"font-size: 0.875rem;\">Además, se realizarán visitas guiadas que permitirán descubrir los nuevos contenidos del museo y apreciar los avances en su propuesta museográfica.</span></div><div><br></div><div><b>Museo Casa del Dr. Emilio Penza</b></div><div><span style=\"font-size: 0.875rem;\">También de 18:00 a 24:00 horas, se ofrecerán visitas guiadas para conocer la historia, los espacios y los testimonios que dan cuenta de la vida del Dr. Emilio Penza, generando una instancia de intercambio entre el público y las guías del museo.</span></div><div><br></div><div><b>Museo Silveira Silva: una experiencia sonora inmersiva</b></div><div><span style=\"font-size: 0.875rem;\">Una de las propuestas innovadoras de esta edición será «Memoria acústica», un proyecto sonoro inmersivo de Lucía Trentini que invita a descubrir la obra de Claudio Silveira Silva desde una nueva perspectiva.&nbsp;</span><span style=\"font-size: 0.875rem;\">La experiencia propone un recorrido por las creaciones del artista, acompañado de un diseño sonoro que entrelaza canciones y testimonios, generando una conexión diferente entre el visitante y las obras.&nbsp;</span><span style=\"font-size: 0.875rem;\">La actividad comenzará a las 20:00 horas en el Museo Silveira Silva, ubicado en Lavalleja y Rivera, con ingreso por la puerta del patio sobre calle Rivera.</span></div><div><br></div><div>Importante: se solicita a quienes participen de esta experiencia concurrir con sus teléfonos celulares cargados y auriculares.</div><div><br></div><div>Una noche para descubrir, recorrer y vivir nuestros museos de una manera diferente.</div>",
-   "categoria_nombre": "Noticias departamentales",
-   "fecha": "8 de diciembre, 2026",
-   "fecha_publicacion": "2026-12-08T09:21:53.338474+00:00",
-   "imagen": "https://raw.githubusercontent.com/Unseen26uy/durazno-feed/main/media/717aec78bf0c29fca19931d8.jpg",
-   "og_imagen": "https://raw.githubusercontent.com/Unseen26uy/durazno-feed/main/media/717aec78bf0c29fca19931d8.jpg"
   }
  ]
 }
