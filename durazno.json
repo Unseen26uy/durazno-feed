@@ -1,8 +1,32 @@
 {
- "generated_at": "2026-12-23T17:09:02.292Z",
+ "generated_at": "2026-12-23T21:59:56.715Z",
  "source": "durazno.uy",
  "api": "https://durazno.uy/api/noticias?pagina=1&por_pagina=30",
  "items": [
+  {
+   "id": 6051,
+   "titulo": "Concurso de decoración navideña: mañana se entregan los premios tras la participación de más de 110 familias",
+   "alias": "concurso-de-decoracion-navidena-manana-se-entregan-los-premios-tras-la-participacion-de-mas-de-110-familias",
+   "resumen": "Con una destacada participación de vecinos de los diferentes barrios de la ciudad, culminó el concurso de decoración navideña de hogares, impulsado por la Coordinación de Eventos del Gobierno de Durazno.",
+   "contenido": "Más de 110 familias se sumaron a la propuesta, decorando sus viviendas con luces, adornos y motivos navideños, aportando color, creatividad y alegría a los barrios de la ciudad.<div><br><div>Tras la evaluación realizada por el jurado, <b>este jueves 24 de diciembre, a la hora 11:00, se realizará la entrega de premios a los ganadores.</b></div><div><b><br></b></div><div><b>Se entregarán ocho premios de $12.500</b>,<b> </b>uno por cada Centro Barrial, totalizando <b>$100.000 en premiación.</b></div><div><br></div><div>Desde el Gobierno de Durazno<b> se destaca y agradece el entusiasmo y la dedicación de todas las familias que formaron parte de esta iniciativa</b>, contribuyendo a <b>fortalecer la convivencia barrial y a compartir el espíritu de la Navidad.</b></div><div><br></div><div><br></div></div>",
+   "categoria_nombre": "Noticias departamentales",
+   "fecha": "23 de diciembre, 2026",
+   "fecha_publicacion": "2026-12-23T18:31:56.973726+00:00",
+   "imagen": "https://raw.githubusercontent.com/Unseen26uy/durazno-feed/main/media/3363d92f558e39c81cd67b00.jpg",
+   "og_imagen": "https://raw.githubusercontent.com/Unseen26uy/durazno-feed/main/media/3363d92f558e39c81cd67b00.jpg"
+  },
+  {
+   "id": 6050,
+   "titulo": "Horarios especiales de atención para el 24 y 31 de diciembre",
+   "alias": "horarios-especiales-de-atencion-para-el-24-y-31-de-diciembre",
+   "resumen": "El Gobierno de Durazno informa que, con motivo de las tradicionales fiestas de Navidad y Año Nuevo, los días 24 y 31 de diciembre las dependencias de la Intendencia funcionarán en horario especial, de 09:00 a 12:00 horas.",
+   "contenido": "<div>La <b>atención al público en las cajas</b> será <b>de 09:15 a 11:30 horas.</b></div><div><br></div><div>Asimismo, el <b>Gimnasio Terry Jhonson</b> y la<b> Piscina Municipal</b> permanecerán abiertos <b>de 7:00 a 12:00 horas en ambas jornadas.</b></div><div><br></div><iframe src=\"/uploads/d00858f6292642b3b8ccc5c0bc78f66d.pdf\" loading=\"lazy\" class=\"w-full rounded-xl border border-slate-200\" style=\"height:75vh\"></iframe><p><br></p><div><br></div><div><br></div><div><hr><br></div><div><br></div><div></div>",
+   "categoria_nombre": "Noticias departamentales",
+   "fecha": "23 de diciembre, 2026",
+   "fecha_publicacion": "2026-12-23T17:16:00+00:00",
+   "imagen": "https://raw.githubusercontent.com/Unseen26uy/durazno-feed/main/media/907f54baecc84d35c5090e58.png",
+   "og_imagen": "https://raw.githubusercontent.com/Unseen26uy/durazno-feed/main/media/907f54baecc84d35c5090e58.png"
+  },
   {
    "id": 6049,
    "titulo": "Notificación - N°: INF-023892/2026",
@@ -338,30 +362,6 @@
    "fecha_publicacion": "2026-12-14T15:39:48.481665+00:00",
    "imagen": "https://raw.githubusercontent.com/Unseen26uy/durazno-feed/main/media/1b2e61ade59c3e199e3e6d73.jpg",
    "og_imagen": "https://raw.githubusercontent.com/Unseen26uy/durazno-feed/main/media/1b2e61ade59c3e199e3e6d73.jpg"
-  },
-  {
-   "id": 6019,
-   "titulo": "El Centro de Lenguas de Durazno realiza el cierre cursos 2026",
-   "alias": "el-centro-de-lenguas-de-durazno-realiza-el-cierre-cursos-2026",
-   "resumen": "El Centro de Lenguas Extranjeras de Durazno invita a la comunidad a presenciar el acto de cierre de cursos 2026 y entrega de diplomas a los egresados del ciclo del año 2025.\n",
-   "contenido": "<div>La actividad se cumplirá el<b> martes 15 de diciembre</b> a la <b>hora 20:00 </b>en <b>Sala Lavalleja</b>, ubicada en Batlle y Ordóñez y Eusebio Píriz.</div><div><br></div><div>El <b>Programa Centro de Lenguas</b>, dependiente de la <b>Administración Nacional de Educación Pública</b> (ANEP), cuenta con el apoyo del Gobierno de Durazno.</div>",
-   "categoria_nombre": "Noticias departamentales",
-   "fecha": "14 de diciembre, 2026",
-   "fecha_publicacion": "2026-12-14T13:56:00.027864+00:00",
-   "imagen": "https://raw.githubusercontent.com/Unseen26uy/durazno-feed/main/media/d28ec690b367254ddf477f1b.jpg",
-   "og_imagen": "https://raw.githubusercontent.com/Unseen26uy/durazno-feed/main/media/d28ec690b367254ddf477f1b.jpg"
-  },
-  {
-   "id": 6018,
-   "titulo": "Concursos de decoración navideña en Durazno, San Jorge y Blanquillo",
-   "alias": "concursos-de-decoracion-navidena-en-durazno-san-jorge-y-blanquillo",
-   "resumen": "En el marco de las actividades de Navidad, el Gobierno de Durazno invita a los vecinos a sumarse a las propuestas de decoración de hogares, promoviendo la participación de las familias y el espíritu navideño en sus comunidades.",
-   "contenido": "<h2>San Jorge y Blanquillo</h2><p>Las<b> Juntas Locales de San Jorge y Blanquillo </b>se sumaron a la iniciativa, invitando a las familias de ambas localidades a <b>decorar los frentes de sus viviendas, jardines, balcones o patios.</b></p><p>El <b>período de participación</b> será del<b> 10 al 23 de diciembre</b>, debiendo realizarse las inscripciones en las respectivas Juntas Locales.</p><p>Un jurado recorrerá las viviendas participantes y seleccionará las tres decoraciones más destacadas, teniendo en cuenta la creatividad, la originalidad y el espíritu navideño.</p><h2>Los premios serán:</h2><table class=\"w-full border-collapse\"><thead><tr><th scope=\"col\" class=\"border p-2\">●</th><th scope=\"col\" class=\"border p-2\">Primer premio: súper canasta navideña y mención especial por participación.</th></tr></thead><tbody><tr><td class=\"border p-2\">●</td><td class=\"border p-2\">Segundo premio: canasta navideña y mención por participación.</td></tr><tr><td class=\"border p-2\">●</td><td class=\"border p-2\">Tercer premio: mención por participación.</td></tr></tbody></table><p><span style=\"font-size: 1.5rem; font-weight: 700;\">Ciudad de Durazno: «La Navidad en mi Barrio»</span></p><p>Por otra parte, continúa desarrollándose el concurso de decoración de hogares «La Navidad en mi Barrio», que abarca todos los barrios de la ciudad de Durazno a través de los ocho Centros de Integración Barrial (CIB).</p><p>Las<b> inscripciones permanecen abiertas hasta este viernes 11 de diciembre</b> en los respectivos centros barriales.</p><p>A partir del <b>12 de diciembr</b>e, el jurado comenzará a evaluar las viviendas participantes. Se otorgará un<b> premio de $12.500 por cada Centro Barrial </b>y la <b>entrega de premios se realizará el 24 de diciembre.</b></p><p>Ambas propuestas buscan<b> que los vecinos sean protagonistas de estas fiestas</b>, compartiendo en comunidad<b> la magia y las tradiciones de la Navidad.</b></p><p><br></p>",
-   "categoria_nombre": "Noticias departamentales",
-   "fecha": "11 de diciembre, 2026",
-   "fecha_publicacion": "2026-12-11T15:28:30.836115+00:00",
-   "imagen": "https://raw.githubusercontent.com/Unseen26uy/durazno-feed/main/media/8f96ccb977bab2e9aa863c77.jpg",
-   "og_imagen": "https://raw.githubusercontent.com/Unseen26uy/durazno-feed/main/media/8f96ccb977bab2e9aa863c77.jpg"
   }
  ]
 }
