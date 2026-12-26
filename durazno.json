@@ -1,8 +1,20 @@
 {
- "generated_at": "2026-12-24T21:54:10.145Z",
+ "generated_at": "2026-12-26T02:09:29.665Z",
  "source": "durazno.uy",
  "api": "https://durazno.uy/api/noticias?pagina=1&por_pagina=30",
  "items": [
+  {
+   "id": 6053,
+   "titulo": "Puente viejo cerrado y situación de caminos y rutas en Durazno – 25/12 - 22:00 horas",
+   "alias": "puente-viejo-cerrado-y-situacion-de-caminos-y-rutas-en-durazno-25-12-22-00-horas",
+   "resumen": "El Gobierno de Durazno solicita a la población extremar las precauciones al circular por calles, caminos y rutas de todo el departamento, debido a las intensas lluvias registradas en las últimas horas…",
+   "contenido": "El Gobierno de Durazno solicita a la población extremar las precauciones al circular por calles, caminos y rutas de todo el departamento, debido a las intensas lluvias registradas en las últimas horas. <b>El puente Ing. Federico Capurro (Puente Viejo) queda cerrado desde las 22hs.&nbsp;</b><div><br></div><div>El Centro Coordinador de Emergencias Departamentales (CECOED) y diferentes reparticiones de la Intendencia, entre ellas Obras y Servicios, se encuentran trabajando de forma coordinada, monitoreando la situación y atendiendo las diferentes afectaciones.</div><div><br></div><div>De acuerdo con el relevamiento realizado por la Jefatura de Policía de Durazno, actualizado a las 21:00 horas, se registran cortes o dificultades de circulación en los siguientes puntos:</div><div><br></div><div>Seccional 2.ª: Villa Boas.</div><div><span style=\"font-size: 0.875rem;\">Seccional 3.ª: arroyos Las Minas y Los Molles.</span></div><div><span style=\"font-size: 0.875rem;\">Seccional 4.ª: arroyo de Cuadra y Perico Flaco.</span></div><div><span style=\"font-size: 0.875rem;\">Seccional 5.ª: puentes Comegente y Carpintería (Ruta 100), El Juncal (Ruta 100 hacia el norte), cañada Las Arenas (camino vecinal) y Los Paraguayos.</span></div><div><span style=\"font-size: 0.875rem;\">Seccional 6.ª: puente sobre arroyo Blanquillo y Paimi.</span></div><div><span style=\"font-size: 0.875rem;\">Seccional 7.ª: arroyo Sarandí, camino vecinal hacia Cuchilla de Ramírez y Ruta 42, San José de las Cañas.</span></div><div><span style=\"font-size: 0.875rem;\">Seccional 8.ª: pasos El Sauce, San Juan, Santa Rita del Yí y Las Palmas.</span></div><div><span style=\"font-size: 0.875rem;\">Seccional 9.ª: sin afectaciones reportadas.</span></div><div><span style=\"font-size: 0.875rem;\">Seccional 10.ª: paso El Sauce.</span></div><div><span style=\"font-size: 0.875rem;\">Seccional 11.ª: camino El Tala, arroyo Juan Esteban.</span></div><div><span style=\"font-size: 0.875rem;\">Seccional 12.ª: arroyo Feliciano.</span></div><div><span style=\"font-size: 0.875rem;\">Seccional 13.ª: calle San Martín (Puerto de los Barriles) y camino Rebollo (Cañada Sandú), sin paso para vehículos pequeños.</span></div><div><span style=\"font-size: 0.875rem;\">Seccional 14.ª: camino La Yeguada.</span></div><div><span style=\"font-size: 0.875rem;\">Seccional 15.ª: camino Maciel y camino Los Hornos.</span></div><div><br></div><div>La zona de playas y parte del camping se encuentran anegadas.</div><div>Se exhorta a circular con máxima precaución en todo el departamento, <b>evitar desplazamientos innecesarios</b>, no intentar atravesar zonas inundadas y mantenerse informado a través de los canales oficiales.</div>",
+   "categoria_nombre": "Noticias departamentales",
+   "fecha": "25 de diciembre, 2026",
+   "fecha_publicacion": "2026-12-26T00:52:38.729781+00:00",
+   "imagen": "https://raw.githubusercontent.com/Unseen26uy/durazno-feed/main/media/f0f56f4b8bfd6c544d5704dc.png",
+   "og_imagen": "https://raw.githubusercontent.com/Unseen26uy/durazno-feed/main/media/f0f56f4b8bfd6c544d5704dc.png"
+  },
   {
    "id": 6052,
    "titulo": "Navidad por los Barrios: se conocieron los ocho ganadores del concurso y menciones especiales ",
@@ -350,18 +362,6 @@
    "fecha_publicacion": "2026-12-14T19:25:03.622722+00:00",
    "imagen": "https://raw.githubusercontent.com/Unseen26uy/durazno-feed/main/media/d95fa8e7bad138ee98740e3f.jpg",
    "og_imagen": "https://raw.githubusercontent.com/Unseen26uy/durazno-feed/main/media/d95fa8e7bad138ee98740e3f.jpg"
-  },
-  {
-   "id": 6021,
-   "titulo": "“La Navidad en mi Barrio”: 107 hogares participan del concurso de decoración navideña",
-   "alias": "la-navidad-en-mi-barrio-107-hogares-participan-del-concurso-de-decoracion-navidena",
-   "resumen": "Un total de 107 hogares de distintos barrios de la ciudad de Durazno se inscribieron en el concurso de decoración navideña “La Navidad en mi Barrio”, impulsado por el Gobierno de Durazno a través de los Centros de Integración Barrial (CIB).",
-   "contenido": "La iniciativa busca <b>que los vecinos sean protagonistas de estas fiestas</b>, promoviendo <b>la creatividad, el encuentro y la convivencia</b>, y compartiendo en comunidad<b> la magia y las tradiciones de la Navidad.</b><div><br><div>Este<b> lunes 14 de diciembre</b>, comenzará el&nbsp;<b>recorrido a las viviendas participantes </b>para&nbsp;<b>evaluar las decoraciones</b>. El <b>jurado </b>está integrado por el artista plástico <b>Eduardo Cortazzo</b>, la gerente del Centro Comercial e Industrial de Durazno, <b>Lucía Silva Malladot</b>, y el arquitecto <b>Juan Andrés Fernández.</b></div><div><br></div><div>El concurso destina un <b>premio </b>de <b>$12.500 por cada CIB</b>, y los ganadores de cada zona se darán a conocer el próximo <b>domingo 20 de diciembre.</b></div><h2>San Jorge y Blanquillo también se suman a la propuesta</h2><div><br></div><div>Las <b>Juntas Locales de San Jorge</b> y <b>Blanquillo</b> se sumaron a la iniciativa, invitando a las familias de ambas localidades a decorar los frentes de sus viviendas, jardines, balcones y patios.</div><div><br></div><div>Las<b> inscripciones permanecerán abiertas hasta el 23 de diciembre </b>y podrán realizarse en las respectivas Juntas Locales.</div><div><br></div><div>Un jurado recorrerá las viviendas participantes y seleccionará las tres decoraciones más destacadas de cada localidad, teniendo en cuenta la creatividad, la originalidad y el espíritu navideño.</div><div><br></div><div><br></div></div>",
-   "categoria_nombre": "Noticias departamentales",
-   "fecha": "14 de diciembre, 2026",
-   "fecha_publicacion": "2026-12-14T16:44:53.944841+00:00",
-   "imagen": "https://raw.githubusercontent.com/Unseen26uy/durazno-feed/main/media/a5b135b6a97fa3553e560d15.jpg",
-   "og_imagen": "https://raw.githubusercontent.com/Unseen26uy/durazno-feed/main/media/a5b135b6a97fa3553e560d15.jpg"
   }
  ]
 }
